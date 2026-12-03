@@ -1,6 +1,6 @@
 # Scheme Simulator
 
-A small TCP payment-scheme simulator written in Go. It implements the newline-delimited protocol and graceful-shutdown behaviour described in the Form3 take-home exercise.
+A small TCP payment-scheme simulator written in Go. It implements the newline-delimited protocol and graceful-shutdown behaviour described in the  take-home exercise.
 
 ## Requirements
 
